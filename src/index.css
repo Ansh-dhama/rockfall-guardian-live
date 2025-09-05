@@ -2,39 +2,65 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+/* Rockfall Innovators Design System - Mining Industry Theme
+Optimized for field operations with high contrast and emergency response colors.
 All colors MUST be HSL.
 */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Base Colors - High contrast for outdoor visibility */
+    --background: 210 20% 98%;
+    --foreground: 210 40% 8%;
 
+    /* Card System - Clean industrial look */
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 8%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 8%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Primary - Industrial Blue */
+    --primary: 210 100% 40%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Secondary - Professional Gray */
+    --secondary: 210 16% 93%;
+    --secondary-foreground: 210 40% 8%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Muted - Subtle backgrounds */
+    --muted: 210 16% 95%;
+    --muted-foreground: 210 16% 46%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Accent - Highlight blue */
+    --accent: 210 100% 50%;
+    --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    /* Destructive - Emergency red */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    /* Risk Tier Colors - Emergency Response System */
+    --risk-low: 142 76% 36%;
+    --risk-low-foreground: 0 0% 100%;
+    --risk-low-bg: 142 76% 96%;
+
+    --risk-watch: 43 96% 56%;
+    --risk-watch-foreground: 0 0% 100%;
+    --risk-watch-bg: 43 96% 95%;
+
+    --risk-warn: 24 95% 53%;
+    --risk-warn-foreground: 0 0% 100%;
+    --risk-warn-bg: 24 95% 95%;
+
+    --risk-evac: 0 84% 60%;
+    --risk-evac-foreground: 0 0% 100%;
+    --risk-evac-bg: 0 84% 95%;
+
+    /* UI Elements */
+    --border: 210 20% 88%;
+    --input: 210 20% 88%;
+    --ring: 210 100% 40%;
 
     --radius: 0.5rem;
 
@@ -56,33 +82,59 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    /* Base Colors - High contrast dark mode */
+    --background: 210 40% 8%;
+    --foreground: 210 20% 98%;
 
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
+    /* Card System - Dark industrial look */
+    --card: 210 30% 12%;
+    --card-foreground: 210 20% 98%;
 
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 210 30% 12%;
+    --popover-foreground: 210 20% 98%;
 
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    /* Primary - Bright blue for dark mode */
+    --primary: 210 100% 60%;
+    --primary-foreground: 210 40% 8%;
 
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
+    /* Secondary - Dark professional gray */
+    --secondary: 210 20% 20%;
+    --secondary-foreground: 210 20% 98%;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    /* Muted - Dark subtle backgrounds */
+    --muted: 210 20% 16%;
+    --muted-foreground: 210 16% 60%;
 
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
+    /* Accent - Bright highlight */
+    --accent: 210 100% 60%;
+    --accent-foreground: 210 40% 8%;
 
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
+    /* Destructive - Emergency red dark mode */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
+    /* Risk Tier Colors - Dark Mode */
+    --risk-low: 142 76% 36%;
+    --risk-low-foreground: 0 0% 100%;
+    --risk-low-bg: 142 76% 8%;
+
+    --risk-watch: 43 96% 56%;
+    --risk-watch-foreground: 0 0% 100%;
+    --risk-watch-bg: 43 96% 8%;
+
+    --risk-warn: 24 95% 53%;
+    --risk-warn-foreground: 0 0% 100%;
+    --risk-warn-bg: 24 95% 8%;
+
+    --risk-evac: 0 84% 60%;
+    --risk-evac-foreground: 0 0% 100%;
+    --risk-evac-bg: 0 84% 8%;
+
+    /* UI Elements - Dark mode */
+    --border: 210 20% 20%;
+    --input: 210 20% 20%;
+    --ring: 210 100% 60%;
+
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -91,6 +143,56 @@ All colors MUST be HSL.
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+/* Field-optimized components */
+@layer components {
+  /* Large touch-friendly controls */
+  .field-button {
+    @apply h-12 min-w-[120px] text-base font-semibold rounded-lg transition-all duration-200;
+  }
+  
+  .field-input {
+    @apply h-12 text-base px-4 rounded-lg border-2 border-border focus:border-ring focus:ring-2 focus:ring-ring/20;
+  }
+  
+  .field-card {
+    @apply bg-card border-2 border-border rounded-xl p-6 shadow-lg;
+  }
+  
+  /* Risk tier badges */
+  .risk-badge {
+    @apply inline-flex items-center px-4 py-2 rounded-full font-bold text-sm uppercase tracking-wide;
+  }
+  
+  .risk-low {
+    @apply bg-risk-low text-risk-low-foreground;
+  }
+  
+  .risk-watch {
+    @apply bg-risk-watch text-risk-watch-foreground;
+  }
+  
+  .risk-warn {
+    @apply bg-risk-warn text-risk-warn-foreground;
+  }
+  
+  .risk-evac {
+    @apply bg-risk-evac text-risk-evac-foreground;
+  }
+  
+  /* Alert banners */
+  .alert-banner {
+    @apply fixed top-0 left-0 right-0 z-50 p-4 text-center font-bold text-lg shadow-lg animate-pulse;
+  }
+  
+  .alert-banner.warn {
+    @apply bg-risk-warn text-risk-warn-foreground;
+  }
+  
+  .alert-banner.evac {
+    @apply bg-risk-evac text-risk-evac-foreground;
   }
 }
 

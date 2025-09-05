@@ -52,6 +52,26 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
+				'risk-low': {
+					DEFAULT: 'hsl(var(--risk-low))',
+					foreground: 'hsl(var(--risk-low-foreground))',
+					bg: 'hsl(var(--risk-low-bg))'
+				},
+				'risk-watch': {
+					DEFAULT: 'hsl(var(--risk-watch))',
+					foreground: 'hsl(var(--risk-watch-foreground))',
+					bg: 'hsl(var(--risk-watch-bg))'
+				},
+				'risk-warn': {
+					DEFAULT: 'hsl(var(--risk-warn))',
+					foreground: 'hsl(var(--risk-warn-foreground))',
+					bg: 'hsl(var(--risk-warn-bg))'
+				},
+				'risk-evac': {
+					DEFAULT: 'hsl(var(--risk-evac))',
+					foreground: 'hsl(var(--risk-evac-foreground))',
+					bg: 'hsl(var(--risk-evac-bg))'
+				},
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
 					foreground: 'hsl(var(--sidebar-foreground))',
